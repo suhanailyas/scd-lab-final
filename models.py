@@ -29,4 +29,4 @@ class Event:
 
     def is_full(self) -> bool:
         """Return True when no seat is free."""
-        return len(self.students) > self.capacity
+        return len(self.students) >= self.capacity
